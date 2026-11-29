@@ -1,0 +1,7 @@
+## Interface: 16001, 11505, 11504
+## Title: WoW Forever Tome Exporter (/wft)
+## Notes: Exports your equipped gear, enchant IDs, and Fire Resistance for wowforevertome.com/addon
+## Author: WoW Forever Tome
+## Version: 1.0.0
+
+WoWForeverTome_Export.lua
